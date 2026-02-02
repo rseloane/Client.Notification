@@ -1,0 +1,9 @@
+﻿@model string
+@if (!string.IsNullOrEmpty(Model))
+{
+    var statusMessage = Model.StartsWith("Error") ? "danger" : "success";
+    <div class="alert alert-@statusMessage alert-dismissible" role="alert">
+        <button type="button" class="close" data-dismiss="alert" arial-label="Close"><span aria-hidden="true">&times;</span></button>
+        @Model
+    </div>
+}

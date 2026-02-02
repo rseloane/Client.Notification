@@ -1,0 +1,73 @@
+﻿@{
+    ViewBag.Title = "Clients";
+}
+<br />
+<div>
+<div class="row">
+   <div class="col-md-12">  
+    <div class="panel panel-primary">
+        <div class="panel-heading ">
+            <h3 class="panel-title">@ViewBag.Title</h3>
+        </div>
+        <div class="panel-body">
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered" id="tblclient">
+                <thead>
+                    <tr>
+                        <th>Edit</th>
+                        <th>Client Name</th>
+                        <th>Location</th>
+                        <th>RegisteredOn</th>
+                    </tr>
+                </thead>
+               <tbody></tbody>
+              </table>
+            </div>
+        </div>
+  </div>
+</div>
+<input type="button" class="btn btn-sm btn-default" onclick="window.location.href='Index'" value="Return to Home Page" />
+</div>
+<div class="row">
+      <div class="col-md-4">
+        <div class="x_panel">
+            <div class="x_title">
+                <h4>Clients By Locations</h4>
+                <div class="clearfix"></div>
+            </div>
+            <div class="x_content">
+                <canvas id="canvasUsers" width="400" height="400"></canvas>
+            </div>
+        </div>
+      </div>
+        <div class="col-md-4">
+            <div class="x_panel">
+                <div class="x_title">
+                    <h4>Clients By Date</h4>
+                    <div class="clearfix"></div>
+                </div>
+                <div class="x_content">
+                    <canvas id="canvasClientsBar" width="300" height="400"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="x_panel">
+                <div class="x_title">
+                    <h4>All Clients</h4>
+                    <div class="clearfix"></div>
+                </div>
+                <div class="x_content">
+                    <canvas id="canvasUsersAll" width="300" height="400"></canvas>
+                </div>
+            </div>
+        </div>
+  </div> 
+</div>
+
+
+@section Scripts{
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.js"></script>
+    <script src="~/js/site.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.js" integrity="sha512-Lii3WMtgA0C0qmmkdCpsG0Gjr6M0ajRyQRQSbTF6BsrVh/nhZdHpVZ76iMIPvQwz1eoXC3DmAg9K51qT5/dEVg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+}

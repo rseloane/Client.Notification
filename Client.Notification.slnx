@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="Client.Library/Client.Library.csproj" />
+    <Project Path="Client.Notification/Client.Notification.csproj" />
+    <Project Path="Client.SignalRServer/Client.SignalRServer.csproj" Id="d099741f-89a5-41db-aa2d-44e11f5e77a8" />
+  </Folder>
+</Solution>
